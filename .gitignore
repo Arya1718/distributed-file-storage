@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+metadata.db
+nodes/node1/*
+nodes/node2/*
+nodes/node3/*
+!nodes/node1/.gitkeep
+!nodes/node2/.gitkeep
+!nodes/node3/.gitkeep
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/

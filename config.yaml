@@ -1,0 +1,25 @@
+master:
+  host: "127.0.0.1"
+  port: 5000
+  heartbeat_interval: 5
+  replication_factor: 3
+
+storage:
+  chunk_size: 4194304
+  base_dir: "nodes"
+  nodes:
+    - host: "127.0.0.1"
+      port: 5001
+      path: "nodes/node1"
+    - host: "127.0.0.1"
+      port: 5002
+      path: "nodes/node2"
+    - host: "127.0.0.1"
+      port: 5003
+      path: "nodes/node3"
+
+encryption:
+  enabled: true
+
+database:
+  path: "metadata.db"
